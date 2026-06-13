@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Character Counter</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="card">
+    <h1>Character Counter</h1>
+    <p class="subtitle">Write something. Stay within limits.</p>
+
+    <textarea
+      id="textInput"
+      placeholder="Start typing..."
+      maxlength="280"
+    ></textarea>
+
+    <!-- Progress bar container -->
+    <div class="progress-bar-track">
+      <div class="progress-bar-fill" id="progressBar"></div>
+    </div>
+
+    <!-- Stats row -->
+    <div class="stats">
+      <span id="charCount">0</span> / 280 characters
+      <span class="divider">|</span>
+      <span id="wordCount">0</span> words
+      <span class="divider">|</span>
+      <span id="lineCount">0</span> lines
+    </div>
+
+    <!-- Status badge -->
+    <div class="status-badge" id="statusBadge">Ready</div>
+
+    <!-- Action buttons -->
+    <div class="actions">
+      <button id="copyBtn">Copy</button>
+      <button id="clearBtn" class="secondary">Clear</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

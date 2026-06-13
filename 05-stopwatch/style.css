@@ -1,0 +1,162 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #111111;
+  font-family: 'Segoe UI', sans-serif;
+  color: #e0e0e0;
+}
+
+/* ─── Card ──────────────────────────────────────── */
+.card {
+  background: #1e1e1e;
+  border: 1px solid #2a2a2a;
+  border-radius: 14px;
+  padding: 2rem;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+}
+
+h1 {
+  text-align: center;
+  font-size: 1.4rem;
+  color: #888;
+  font-weight: 400;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+}
+
+/* ─── Timer Display ─────────────────────────────── */
+.display {
+  text-align: center;
+  font-size: 4rem;
+  font-weight: 300;
+  letter-spacing: 0.05em;
+  color: #ffffff;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 2rem;
+  /* monospace digits so layout doesn't shift */
+  font-family: 'Courier New', monospace;
+}
+
+/* ─── Controls ──────────────────────────────────── */
+.controls {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.controls button {
+  flex: 1;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s, opacity 0.2s;
+}
+
+#startBtn {
+  background: #6c63ff;
+  color: #fff;
+}
+
+#startBtn:hover {
+  background: #574fd6;
+}
+
+#startBtn.running {
+  background: #e74c3c;
+}
+
+#startBtn.running:hover {
+  background: #c0392b;
+}
+
+#lapBtn {
+  background: #2a2a2a;
+  color: #e0e0e0;
+  border: 1px solid #3a3a3a;
+}
+
+#lapBtn:hover:not(:disabled) {
+  background: #333;
+}
+
+#lapBtn:disabled,
+#resetBtn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.controls button.secondary {
+  background: #2a2a2a;
+  color: #888;
+  border: 1px solid #3a3a3a;
+}
+
+.controls button.secondary:hover:not(:disabled) {
+  background: #333;
+}
+
+/* ─── Lap Section ───────────────────────────────── */
+.lap-section {
+  margin-top: 1.5rem;
+  border-top: 1px solid #2a2a2a;
+  padding-top: 1rem;
+}
+
+.lap-section.hidden {
+  display: none;
+}
+
+.lap-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: #555;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 0 0.25rem;
+  margin-bottom: 0.5rem;
+}
+
+#lapList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+#lapList li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0.25rem;
+  border-bottom: 1px solid #242424;
+  font-size: 0.9rem;
+  font-family: 'Courier New', monospace;
+}
+
+/* Fastest and slowest lap highlights */
+#lapList li.fastest {
+  color: #4caf50;
+}
+
+#lapList li.slowest {
+  color: #f44336;
+}
+
+#lapList li .lap-num {
+  color: #555;
+  min-width: 50px;
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stopwatch</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="card">
+    <h1>Stopwatch</h1>
+
+    <!-- Main timer display: MM:SS:ms -->
+    <div class="display" id="display">00:00:00</div>
+
+    <!-- Control buttons -->
+    <div class="controls">
+      <button id="startBtn">Start</button>
+      <button id="lapBtn" disabled>Lap</button>
+      <button id="resetBtn" class="secondary" disabled>Reset</button>
+    </div>
+
+    <!-- Lap list section — hidden until first lap -->
+    <div class="lap-section hidden" id="lapSection">
+      <div class="lap-header">
+        <span>Lap</span>
+        <span>Split</span>
+        <span>Total</span>
+      </div>
+      <ul id="lapList">
+        <!-- JS adds <li> rows here -->
+      </ul>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

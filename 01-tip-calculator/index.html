@@ -1,51 +1,58 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tip Calculator</title>
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  <div class="card">
-    <h1>Tip Calculator</h1>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tip Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="card">
+      <h1>Tip Calculator</h1>
 
-    <div class="form-group">
-      <label for="bill">Bill Amount (₹)</label>
-      <input type="number" id="bill" placeholder="e.g. 850" min="0" />
-    </div>
-
-    <div class="form-group">
-      <label for="tip">Tip Percentage (%)</label>
-      <input type="number" id="tip" placeholder="e.g. 15" min="0" max="100" />
-    </div>
-
-    <div class="form-group">
-      <label for="people">Number of People</label>
-      <input type="number" id="people" placeholder="e.g. 3" min="1" />
-    </div>
-
-    <button id="calculateBtn">Calculate</button>
-    <button id="resetBtn" class="secondary">Reset</button>
-
-    <div class="result" id="result">
-      <div class="result-row">
-        <span>Tip Amount:</span>
-        <span id="tipAmount">₹0.00</span>
+      <div class="form-group">
+        <label for="bill">Bill Amount (₹)</label>
+        <input type="number" id="bill" placeholder="e.g. 850" min="0" />
       </div>
-      <div class="result-row">
-        <span>Total Bill:</span>
-        <span id="totalBill">₹0.00</span>
+
+      <div class="form-group">
+        <label for="tip">Tip Percentage (%)</label>
+        <input type="number" id="tip" placeholder="e.g. 15" min="0" max="100" />
       </div>
-      <div class="result-row highlight">
-        <span>Per Person:</span>
-        <span id="perPerson">₹0.00</span>
+
+      <div class="form-group tip-preset">
+        <button class="preset-btn"><span id="tip-1">10</span>%</button>
+        <button class="preset-btn"><span id="tip-2">15</span>%</button>
+        <button class="preset-btn"><span id="tip-3">18</span>%</button>
+        <button class="preset-btn"><span id="tip-4">20</span>%</button>
       </div>
+
+      <div class="form-group">
+        <label for="people">Number of People</label>
+        <input type="number" id="people" placeholder="e.g. 3" min="1" />
+      </div>
+
+      <button id="calculateBtn">Calculate</button>
+      <button id="resetBtn" class="secondary">Reset</button>
+
+      <div class="result" id="result">
+        <div class="result-row">
+          <span>Tip Amount:</span>
+          <span id="tipAmount">₹0.00</span>
+        </div>
+        <div class="result-row">
+          <span>Total Bill:</span>
+          <span id="totalBill">₹0.00</span>
+        </div>
+        <div class="result-row highlight">
+          <span>Per Person:</span>
+          <span id="perPerson">₹0.00</span>
+        </div>
+      </div>
+
+      <p class="error" id="error"></p>
     </div>
 
-    <p class="error" id="error"></p>
-  </div>
-
-  <script src="app.js"></script>
-</body>
+    <script src="app.js"></script>
+  </body>
 </html>

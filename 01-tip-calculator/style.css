@@ -10,7 +10,7 @@ body {
   align-items: center;
   justify-content: center;
   background: #111111;
-  font-family: 'Segoe UI', sans-serif;
+  font-family: "Segoe UI", sans-serif;
   color: #e0e0e0;
 }
 
@@ -21,7 +21,7 @@ body {
   padding: 2rem;
   width: 100%;
   max-width: 420px;
-  box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
 }
 
 h1 {
@@ -89,6 +89,7 @@ button.secondary:hover {
   margin-top: 1.5rem;
   border-top: 1px solid #2a2a2a;
   padding-top: 1rem;
+  display: none;
 }
 
 .result-row {
@@ -112,4 +113,26 @@ button.secondary:hover {
   margin-top: 0.75rem;
   min-height: 1.2em;
   text-align: center;
+}
+
+.tip-preset {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.preset-btn {
+  width: 20%;
+  margin-right: 5%;
+  color: #111111;
+  background-color: #9f46ed;
+}
+
+.preset-btn:hover {
+  background: #8929dd;
+}
+
+.preset-btn:last-child {
+  margin-right: 0px;
 }

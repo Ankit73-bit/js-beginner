@@ -1,37 +1,36 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Background Color Switcher</title>
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Background Color Switcher</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="ui-box">
+      <h1>Color Switcher</h1>
+      <p id="colorLabel">#111111</p>
 
-  <div class="ui-box">
-    <h1>Color Switcher</h1>
-    <p id="colorLabel">#111111</p>
+      <div class="btn-row">
+        <button id="randomBtn">Random Color</button>
+        <button id="paletteBtn" class="secondary">From Palette</button>
+      </div>
 
-    <div class="btn-row">
-      <button id="randomBtn">Random Color</button>
-      <button id="paletteBtn" class="secondary">From Palette</button>
+      <!-- Palette: hidden until paletteBtn is clicked -->
+      <div id="palette" class="palette hidden">
+        <!-- JS will render color swatches here -->
+      </div>
+
+      <div class="history-section">
+        <h2>History</h2>
+        <ul id="historyList">
+          <!-- JS will add <li> items here -->
+        </ul>
+        <button id="clearHistoryBtn" class="danger">Clear History</button>
+      </div>
     </div>
 
-    <!-- Palette: hidden until paletteBtn is clicked -->
-    <div id="palette" class="palette hidden">
-      <!-- JS will render color swatches here -->
-    </div>
-
-    <div class="history-section">
-      <h2>History</h2>
-      <ul id="historyList">
-        <!-- JS will add <li> items here -->
-      </ul>
-      <button id="clearHistoryBtn" class="danger">Clear History</button>
-    </div>
-  </div>
-
-  <script src="colors.js"></script>
-  <script src="app.js"></script>
-</body>
+    <script src="colors.js"></script>
+    <script src="app.js"></script>
+  </body>
 </html>

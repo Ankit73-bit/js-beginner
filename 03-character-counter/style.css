@@ -56,6 +56,10 @@ textarea:focus {
   border-color: #6c63ff;
 }
 
+.at-limit, .at-limit:focus {
+  border: 1px solid #e74c3c;
+}
+
 /* Progress bar */
 .progress-bar-track {
   background: #2a2a2a;

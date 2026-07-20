@@ -114,7 +114,7 @@ When the user clicks "Try Again", you need to reset: `currentIndex = 0`, `score 
 
 ## My Suggestions
 
-1. **Draw the state machine before coding.** Three screens, 4 possible states: `idle → question → answered → results`. What triggers each transition? Draw it on paper.
+1. **Draw the state machine before coding.** Three screens, 4 possible states: `idle → question → answered → results`. What triggers each transition? Draw it on paper. 
 
 2. **Don't hardcode 10.** Use `QUESTIONS.length` everywhere. If you change the question count, your code won't break.
 

@@ -22,7 +22,7 @@ str.trim()                 // remove leading/trailing whitespace
 str.split('\n')            // split by newline → array of lines
 str.split(/\s+/)           // split by any whitespace
 ```
-
+ 
 ### 3. Array.filter()
 ```js
 ['hello', '', 'world', ''].filter(w => w !== '')
